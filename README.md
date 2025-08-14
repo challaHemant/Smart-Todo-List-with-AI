@@ -2,7 +2,7 @@
 
 A comprehensive task management system with AI-powered prioritization, deadline suggestions, and context-aware recommendations.
 
-## 🚀 Features
+##  Features
 
 ### Core Functionality
 - **Smart Task Management**: Create, edit, and manage tasks with AI-powered suggestions
@@ -19,7 +19,7 @@ A comprehensive task management system with AI-powered prioritization, deadline 
 - **Smart Categories**: Auto-suggest categories based on task content
 - **Productivity Insights**: Weekly patterns and optimization recommendations
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 ### Frontend (Current Implementation)
 - **Next.js 13+** with App Router
@@ -50,7 +50,7 @@ smart-todo-app/
 └── README.md
 ```
 
-## 🎨 Design Features
+##  Design Features
 
 - **Modern UI**: Clean, professional interface with hover effects
 - **Priority Color Coding**: Visual priority indicators (red/yellow/green)
@@ -149,7 +149,7 @@ CREATE TABLE categories (
 );
 ```
 
-## 🔗 API Endpoints
+##  API Endpoints
 
 ### Task Management
 - `GET /api/tasks/` - Retrieve all tasks
@@ -209,7 +209,7 @@ class DeadlinePredictor:
         pass
 ```
 
-## 🔐 Environment Variables
+##  Environment Variables
 
 Create `.env` file in backend:
 ```env
@@ -220,7 +220,7 @@ OPENAI_API_KEY=your-openai-api-key
 CLAUDE_API_KEY=your-claude-api-key
 ```
 
-## 📊 Sample AI Analysis Output
+##  Sample AI Analysis Output
 
 ```json
 {
@@ -241,7 +241,7 @@ CLAUDE_API_KEY=your-claude-api-key
 }
 ```
 
-## 🎯 Future Enhancements
+##  Future Enhancements
 
 - [ ] **Calendar Integration**: Sync with Google Calendar/Outlook
 - [ ] **Team Collaboration**: Share tasks and projects
@@ -251,7 +251,7 @@ CLAUDE_API_KEY=your-claude-api-key
 - [ ] **Export/Import**: CSV/JSON data export
 - [ ] **Notifications**: Email/SMS reminders
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
@@ -259,17 +259,13 @@ CLAUDE_API_KEY=your-claude-api-key
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📝 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - **shadcn/ui** for the beautiful component library
 - **Lucide React** for the icon set
 - **OpenAI** for AI capabilities inspiration
 - **Django REST Framework** for the robust backend architecture
-
----
-
-**Note**: This is currently a frontend-only implementation with mock data. The Django backend needs to be implemented separately due to WebContainer limitations. All API endpoints and AI integrations are prepared for backend implementation.
